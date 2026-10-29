@@ -212,3 +212,5 @@ dialog label.lock-toggle input[type=checkbox]:focus-visible{outline:2px solid va
 .cc-cat{cursor:default}
 .cc-day{font-size:12px;font-weight:600;color:var(--muted);text-transform:uppercase;letter-spacing:.6px;margin:16px 2px 4px}
 .cc-edit{display:block;margin:16px auto 0;font-size:13px}
+.fx-sub{display:block;font-size:11px;font-weight:500;color:var(--muted);margin-top:2px}
+#mm-pay[hidden]{display:none}

@@ -1,7 +1,7 @@
 // Category lists (expense / income) that you manage once and pick from every time.
 // Stored in data.categories so they travel with JSON and cloud backups.
 const CAT_DEFAULTS={expense:['Food & groceries','Shopping','Bills','Transport','Fuel','Materials','Packaging','Maintenance','Other'],income:['Salary','Sales','Fishing trips','Other']};
-const CAT_SKIP=new Set(['Transfer','Card payment','Savings transfer']);
+const CAT_SKIP=new Set(['Transfer','Card payment','Savings transfer','Currency exchange']);
 function ensureCats(){const c=data.categories;if(c&&Array.isArray(c.expense)&&Array.isArray(c.income))return c;
  // First use: start from the defaults plus every category you've already used.
  const out={expense:[...CAT_DEFAULTS.expense],income:[...CAT_DEFAULTS.income]};
